@@ -1,0 +1,1 @@
+https://github.com/tatari-tv/hiring-homework-public/releases/download/master/tatari_frontend_engineer_homework.zip
