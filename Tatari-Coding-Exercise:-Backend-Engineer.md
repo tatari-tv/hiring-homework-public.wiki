@@ -1,8 +1,6 @@
 # Tatari Backend Engineer Coding Exercise
 This is a coding exercise to assess your programming ability and problem
 solving skills.
-
-Download [here]( https://github.com/tatari-tv/hiring-homework-public/releases/download/master/tatari_backend_engineer_coding_exercise.zip).
 ## Timeboxing
 We want to be respectful of your time, so any work on this should be
 timeboxed to no more than 3-4 hours, tops. Submit your work within 5
